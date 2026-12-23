@@ -9,6 +9,15 @@ Red neuronal convolucional (CNN) que clasifica una radiografía de tórax como *
 
 > Proyecto educativo. No es un dispositivo médico y no debe usarse para diagnosticar.
 
+| Radiografías normales | Radiografías con neumonía |
+|---|---|
+| ![Normales](docs/normales.png) | ![Neumonía](docs/neumonia.png) |
+
+<p align="center">
+  <img src="docs/prediccion.png" width="360" alt="Confianza de la predicción para una radiografía nueva"/><br/>
+  <em>Predicción sobre una radiografía nueva: 96 % de confianza en neumonía.</em>
+</p>
+
 ## Cómo funciona
 
 1. **Datos:** radiografías organizadas en `chest_xray/train`, `test` y `val` (estructura del dataset público de radiografías de tórax). El dataset no está en el repositorio por su tamaño.
